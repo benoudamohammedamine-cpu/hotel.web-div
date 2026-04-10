@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Document</title>
+</head>
+<body>
+   <nav class="navbar"> 
+    <div class="logo">
+      <img src="images/logo9.png" alt="">
+    </div>
+     
+    <div class="special">
+      <img src="images/special.png" alt="">
+    </div>
+    
+    <ul class="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#rooms">Rooms</a></li>
+      <li><a href="#booking">Booking</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="frontend">
+    <img src="images/frontend.jpg" class="frontend-img">
+
+    <div class="about-frontend">
+      <div class="welcom-text">
+        <h1>Experience Elegance</h1>
+      </div>
+
+      <button id="learnMore">Learn More</button>
+      <div class="stars">★★★★★</div>
+    </div>
+  </section>
+
+  <div id="Overlay" class="overlay">
+    <div class="overlay-content">
+
+      <span id="closeOverlay">&times;</span>
+    
+      <div class="hotel-row">
+        <div class="hotel-text">
+          <h1>Our Boutique Hotel</h1>
+          <p>
+            Our hotel offers a peaceful and luxurious experience in the heart of the city.
+            We focus on comfort, quality service, and a relaxing atmosphere for all guests.
+            Enjoy modern facilities, beautiful spaces, and a memorable stay with us.
+          </p>
+        </div>
+        <img src="images/reception.jpg">
+      </div>
+
+      <div class="swiming">
+        <div class="hotel-text">
+          <h2>Swimming Pool</h2>
+          <p>
+            Spacious outdoor pool (10m x 5m), surrounded by a calm garden and relaxing seating area.
+          </p>
+        </div>
+        <img src="images/swimming pool1.jpg">  
+      </div>
+
+      <div class="hotel-text">
+        <h2>Cafeteria</h2>
+        <p>
+          Modern cafe serving coffee and snacks, with a quiet and comfortable atmosphere.
+        </p>
+      </div>
+
+      <div class="cafe">
+        <img src="images/cafe1.jpg">
+        <img src="images/cafe2.jpg">
+      </div>
+    
+      <div class="restaurant">
+        <div class="restaurant-style">
+          <img src="images/rest1.jpg">
+          <img src="images/rest2.png">
+          <img src="images/rest3.png">
+        </div>  
+
+        <div class="hotel-text">   
+          <h2>Restaurant</h2>
+          <p>
+            Elegant dining space offering a variety of meals, perfect for families and special moments.
+          </p>
+        </div>
+      </div>  
+   
+      <div class="garden">
+        <div class="garden-text">
+          <h2>Garden</h2>
+          <p>Discover our lush garden, apeaceful green retreat</p>
+        </div>
+        <img src="images/garden.jpg">
+      </div>
+
+    </div>   
+  </div>
+
+  <section id="rooms" class="rooms">
+    <h2 class="rooms-title">Our Rooms</h2>
+
+    <p class="rooms-subtitle">
+      Select the room that best suits your needs
+    </p>
+
+    <div class="rooms-container">
+
+      <div class="room-card">
+        <div class="slider">
+          <button class="prev">❮</button>
+
+          <img src="images/single1.png" class="active">
+          <img src="images/single2.png">
+          <img src="images/single3.png">
+
+          <button class="next">❯</button>
+        </div>
+
+        <h3>Single Room 01</h3>
+        <p>$50 / night</p>     
+        <ul class="room-features">
+         <div class="col">
+           <li><i class="fa-solid fa-user"></i> 1 Person</li>
+           <li><i class="fa-solid fa-bed"></i> Single Bed</li>
+           <li><i class="fa-solid fa-wifi"></i> Free Wi-Fi</li>
+           <li><i class="fa-solid fa-bath"></i> Private Bathroom</li>
+          </div>
+        </ul>
+        
+
+        <button class="book-btn" onclick="goToBooking()">Book</button>
+      </div>
+
+      <div class="room-card">
+        <div class="slider">
+          <button class="prev">❮</button>
+
+          <img src="images/double1.png" class="active">
+          <img src="images/double12.png">
+          <img src="images/double13.png">
+          <img src="images/double14.png">
+       
+          <button class="next">❯</button>
+        </div>
+
+        <h3>Double Room 05</h3>
+        <p>$80 / night</p>
+
+        <ul class="room-features">
+          <div class="col">
+            <li><i class="fa-solid fa-user-group"></i> 2 Persons</li>
+            <li><i class="fa-solid fa-bed"></i> Double Bed</li>
+            <li><i class="fa-solid fa-wifi"></i> Free Wi-Fi</li>
+            <li><i class="fa-solid fa-tree"></i> Garden View</li>
+          </div>
+        </ul>
+
+        <button class="book-btn" onclick="goToBooking()">Book</button>
+      </div>
+
+      <div class="room-card">
+        <div class="slider">
+          <button class="prev">❮</button>
+
+          <img src="images/double2.png" class="active">
+          <img src="images/double22.png">
+          <img src="images/double23.png">
+
+          <button class="next">❯</button>
+        </div>
+
+        <h3>Deluxe Room 04</h3>
+        <p>$90 / night</p>
+
+        <ul class="room-features">
+          <div class="col">
+           <li><i class="fa-solid fa-crown"></i> Luxury Room</li>
+            <li><i class="fa-solid fa-bed"></i> King Bed</li>
+           <li><i class="fa-solid fa-bath"></i> Private Bathroom</li>
+           <li><i class="fa-solid fa-water-ladder"></i> Pool View</li>
+          </div>
+        </ul>
+
+        <button class="book-btn" onclick="goToBooking()">Book</button>
+      </div>
+
+      <div class="room-card">
+        <div class="slider">
+          <button class="prev">❮</button>
+
+          <img src="images/triple1.jpg" class="active">
+          <img src="images/triple2.jpg">
+          <img src="images/triple3.jpg">
+
+          <button class="next">❯</button>
+        </div>
+
+        <h3>Triple Room 02</h3>
+        <p>$120 / night</p>
+
+        <ul class="room-features">
+            <div class="col">
+            <li><i class="fa-solid fa-user-group"></i> 3 Persons</li>
+            <li><i class="fa-solid fa-bed"></i> 3 Single Beds</li>
+            <li><i class="fa-solid fa-wifi"></i> Free Wi-Fi</li>
+            <li><i class="fa-solid fa-city"></i> City View</li>
+          </div>
+        </ul>
+
+        <button class="book-btn" onclick="goToBooking()">Book</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="booking" class="booking">
+    <div class="booking-box"> 
+      <h2>Book Your Room</h2>
+
+      <form id="bookingForm" class="bookingForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+       
+        <label>Check-in Date</label>
+        <input type="date" required>
+       
+        <label>Check-out Date</label>
+        <input type="date" required>
+
+        <select required>
+          <option value="">Select Room</option>
+          <option>Single Room 01</option>
+          <option>Double Room 05</option>
+          <option>Deluxe Room 04</option>
+          <option>Triple Room 02</option>
+        </select>
+
+        <button type="submit">Confirm Booking</button>
+        <p id="message"></p>
+      </form> 
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="contact-header">
+      <h2>Do you have any questions?</h2>
+      <p>Contact us !</p>
+    </div>
+
+    <div class="contact-box">
+      <form>
+        <label>Name</label>
+
+        <div class="name-row">
+          <input type="text" placeholder="First name" required>
+          <input type="text" placeholder="Last name" required>
+        </div>
+
+        <label>Email</label>
+        <input type="email" placeholder="Your email" required>
+
+        <label>Message</label>
+        <textarea placeholder="Ask us anything..." rows="7" required></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="sponsors">
+    <h3>Thanks to our partners:</h3>
+    <img src="images/sponsor2.png" alt="Sponsors">
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
